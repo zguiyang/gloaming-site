@@ -51,7 +51,7 @@ export const PRICING_TEXT: Record<Locale, PricingText> = {
     meta: {
       title: 'Gloaming Reader 定价与套餐：Free / Pro / Max 额度与早鸟价',
       description:
-        'Gloaming Reader 官方托管套餐：Free $0，Pro $6.9/月起，Max $14.9/月起（早鸟价）。开源 AGPL-3.0，自部署免费，不含订阅与配额机制。',
+        'Gloaming Reader 官方托管套餐：读英文原版书的 AI 阅读环境。Free $0，Pro $6.9/月起，Max $14.9/月起（早鸟价）。开源 AGPL-3.0，自部署免费，不含订阅与配额机制。',
     },
     title: '定价：免费开始读，需要时再升级。',
     lead: '官方托管服务提供 Free、Pro、Max 三档，按套餐包含 AI 请求、语音合成与书架额度。Gloaming Reader 以 AGPL-3.0 开源，自部署免费，且不含订阅或配额机制。',
@@ -65,17 +65,17 @@ export const PRICING_TEXT: Record<Locale, PricingText> = {
     plans: {
       free: {
         name: 'Free',
-        description: '完整的阅读器，每日有合理使用额度。',
+        description: '读英文原版书的完整阅读器，每日有合理使用额度。',
         cta: '免费开始',
       },
       pro: {
         name: 'Pro',
-        description: '更高的 AI 与语音额度，适合日常持续阅读。',
+        description: '更高的 AI 与语音额度，适合每天持续读原版书。',
         cta: '在应用中订阅 Pro',
       },
       max: {
         name: 'Max',
-        description: '托管版最高额度，面向重度阅读。',
+        description: '托管版最高额度，面向重度原版书阅读。',
         cta: '在应用中订阅 Max',
       },
     },
@@ -145,7 +145,7 @@ export const PRICING_TEXT: Record<Locale, PricingText> = {
     meta: {
       title: 'Gloaming Reader Pricing: Plans, Quotas and Early-Bird Prices',
       description:
-        'Gloaming Reader hosted plans: Free $0, Pro from $6.9/mo, Max from $14.9/mo (early-bird). Open source AGPL-3.0 and free to self-host, with no quotas.',
+        'Gloaming Reader hosted plans for reading real English books: Free $0, Pro from $6.9/mo, Max from $14.9/mo (early-bird). Open source AGPL-3.0 and free to self-host, with no quotas.',
     },
     title: 'Pricing: free to start, upgrade when you need more.',
     lead: 'The official hosted service comes in Free, Pro, and Max, with AI requests, speech synthesis, and shelf quotas by plan. Gloaming Reader is open source under AGPL-3.0: self-hosting is free and has no subscription or quota mechanisms.',
@@ -159,17 +159,17 @@ export const PRICING_TEXT: Record<Locale, PricingText> = {
     plans: {
       free: {
         name: 'Free',
-        description: 'The full reader with daily fair-use quotas.',
+        description: 'The full reader for real English books, with daily fair-use quotas.',
         cta: 'Start free',
       },
       pro: {
         name: 'Pro',
-        description: 'Higher AI and speech quotas for regular reading.',
+        description: 'Higher AI and speech quotas for reading English books every day.',
         cta: 'Subscribe to Pro in the app',
       },
       max: {
         name: 'Max',
-        description: 'The highest hosted quotas for heavy reading.',
+        description: 'The highest hosted quotas for heavy book reading.',
         cta: 'Subscribe to Max in the app',
       },
     },

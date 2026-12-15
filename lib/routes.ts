@@ -10,6 +10,13 @@ export const ROUTE_KEYS = [
   'privacy',
   'aup',
   'refund',
+  'lingq-alternative',
+  'beelinguapp-alternative',
+  'mengge-yueduqi-alternative',
+  'read-epub-online',
+  'epub-yuanzhu-yuedu',
+  'shuangyu-duizhao-yuedu',
+  'learn-english-by-reading',
 ] as const;
 
 export type RouteKey = (typeof ROUTE_KEYS)[number];
@@ -30,6 +37,13 @@ const SEGMENTS: Record<RouteKey, string> = {
   privacy: 'privacy',
   aup: 'aup',
   refund: 'refund',
+  'lingq-alternative': 'lingq-alternative',
+  'beelinguapp-alternative': 'beelinguapp-alternative',
+  'mengge-yueduqi-alternative': 'mengge-yueduqi-alternative',
+  'read-epub-online': 'read-epub-online',
+  'epub-yuanzhu-yuedu': 'epub-yuanzhu-yuedu',
+  'shuangyu-duizhao-yuedu': 'shuangyu-duizhao-yuedu',
+  'learn-english-by-reading': 'learn-english-by-reading',
 };
 
 /** Chinese lives at the root; English lives under /en. Always returns a trailing-slash path. */

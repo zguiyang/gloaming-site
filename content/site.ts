@@ -26,6 +26,7 @@ export type SiteText = {
     productTitle: string;
     legalTitle: string;
     resourcesTitle: string;
+    guidesTitle: string;
     legal: Record<LegalNavKey, string>;
     resources: {
       app: string;
@@ -70,6 +71,7 @@ export const SITE_TEXT: Record<Locale, SiteText> = {
       productTitle: '产品',
       legalTitle: '法律条款',
       resourcesTitle: '资源',
+      guidesTitle: '指南与对比',
       legal: {
         terms: '服务条款',
         privacy: '隐私政策',
@@ -117,6 +119,7 @@ export const SITE_TEXT: Record<Locale, SiteText> = {
       productTitle: 'Product',
       legalTitle: 'Legal',
       resourcesTitle: 'Resources',
+      guidesTitle: 'Guides & comparisons',
       legal: {
         terms: 'Terms of Service',
         privacy: 'Privacy Policy',

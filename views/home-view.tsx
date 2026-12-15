@@ -141,6 +141,15 @@ export function HomeView({ locale }: { locale: Locale }) {
               </li>
             ))}
           </ul>
+
+          <p className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+            <span className="font-medium text-muted-foreground">{features.linksLabel}</span>
+            {features.links.map((link) => (
+              <Link key={link.route} href={routePath(locale, link.route)} className={textLink}>
+                {link.label}
+              </Link>
+            ))}
+          </p>
         </div>
       </section>
 

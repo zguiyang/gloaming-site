@@ -1,4 +1,5 @@
 import type { Locale } from '@/lib/i18n';
+import type { RouteKey } from '@/lib/routes';
 
 export type HomeContent = {
   meta: { title: string; description: string };
@@ -22,6 +23,8 @@ export type HomeContent = {
     title: string;
     lead: string;
     items: { title: string; body: string }[];
+    linksLabel: string;
+    links: { label: string; route: RouteKey }[];
   };
   boundaries: {
     title: string;
@@ -62,16 +65,16 @@ export type HomeContent = {
 export const HOME_CONTENT: Record<Locale, HomeContent> = {
   zh: {
     meta: {
-      title: 'Gloaming Reader 书灯阅读｜AI 英语阅读环境（EPUB 点词查询 · 双语对照）',
+      title: 'Gloaming Reader 书灯阅读｜AI 英语原版书阅读工具（EPUB 点词查询 · 双语对照）',
       description:
-        '面向中文英语学习者的 AI 原生英语阅读环境：导入自己的 EPUB，在阅读页点词查询、双语对照、页内问 AI 与 TTS 朗读；开源 AGPL-3.0，可免费自部署。',
+        'Gloaming Reader（书灯阅读）是面向中文英语学习者的 AI 英语阅读环境：导入 EPUB 原版书，点词查询、双语对照、页内问 AI、TTS 朗读。早鸟 $6.9/月，开源可免费自部署。',
     },
     hero: {
       brandPrefix: 'Gloaming Reader 书灯阅读',
       eyebrow: 'AI 原生英语阅读环境 · 正式版',
       titleLine1: '真实原文值得读，',
       titleLine2: '但经常读不下去。',
-      lead: 'Gloaming Reader（书灯阅读）是面向中文英语学习者的 AI 原生阅读环境。导入你自己的 EPUB，在安静的阅读器里读真实英文；遇到生词、长句或整段读不懂时，帮助就在正文旁。',
+      lead: 'Gloaming Reader（书灯阅读）是面向中文英语学习者的 AI 原生阅读环境。导入你自己的 EPUB 原版书，在安静的阅读器里读真实英文原著；遇到生词、长句或整段读不懂时，帮助就在正文旁。',
       primaryCta: '开始阅读',
       secondaryCta: '看看如何自部署',
       shotAlt: 'Gloaming Reader 阅读界面：英文小说正文居中排版，顶部显示书名、章节进度与工具栏。',
@@ -119,6 +122,15 @@ export const HOME_CONTENT: Record<Locale, HomeContent> = {
           title: '读或听',
           body: '打开 TTS 朗读，逐词高亮跟着走；眼睛累了或在路上，也能接着读。',
         },
+      ],
+      linksLabel: '延伸阅读',
+      links: [
+        { label: '英语原版书阅读', route: 'epub-yuanzhu-yuedu' },
+        { label: '双语对照阅读', route: 'shuangyu-duizhao-yuedu' },
+        { label: '在线 EPUB 阅读器', route: 'read-epub-online' },
+        { label: '用阅读学英语', route: 'learn-english-by-reading' },
+        { label: 'LingQ 替代对比', route: 'lingq-alternative' },
+        { label: '蒙哥阅读器替代', route: 'mengge-yueduqi-alternative' },
       ],
     },
     boundaries: {
@@ -198,16 +210,16 @@ export const HOME_CONTENT: Record<Locale, HomeContent> = {
   },
   en: {
     meta: {
-      title: 'Gloaming Reader: AI English Reading App for EPUB, Tap to Look Up',
+      title: 'Gloaming Reader: AI English Reading App — Read EPUB Books with Tap-to-Translate',
       description:
-        'AI-native English reading for Chinese learners: bring your own EPUB, tap to look up words, bilingual view, in-page AI and TTS. Open source, self-hostable.',
+        'AI-native English reading app for Chinese learners: bring your own EPUB and read English books with tap-to-translate, bilingual view, in-page AI and TTS. From $6.9/mo, open-source (AGPL-3.0) with free self-hosting.',
     },
     hero: {
       brandPrefix: 'Gloaming Reader',
       eyebrow: 'AI-native English reading · Official release',
       titleLine1: 'Real source texts are worth reading,',
       titleLine2: 'but they’re hard to finish.',
-      lead: 'Gloaming Reader is an AI-native reading environment for Chinese learners of English. Bring your own EPUB, read authentic English in a calm, book-like reader, and get help beside the text when a word, sentence, or paragraph blocks you.',
+      lead: 'Gloaming Reader is an AI-native reading environment for Chinese learners of English. Bring your own EPUB, read authentic English books in a calm, book-like reader, and get help beside the text when a word, sentence, or paragraph blocks you.',
       primaryCta: 'Start reading',
       secondaryCta: 'See how self-hosting works',
       shotAlt:
@@ -257,6 +269,15 @@ export const HOME_CONTENT: Record<Locale, HomeContent> = {
           title: 'Read or listen',
           body: 'Turn on TTS with word-by-word highlighting when your eyes are tired or you’re on the move.',
         },
+      ],
+      linksLabel: 'Go deeper',
+      links: [
+        { label: 'Read EPUB online', route: 'read-epub-online' },
+        { label: 'English original books', route: 'epub-yuanzhu-yuedu' },
+        { label: 'Bilingual reading', route: 'shuangyu-duizhao-yuedu' },
+        { label: 'Learn English by reading', route: 'learn-english-by-reading' },
+        { label: 'LingQ alternative', route: 'lingq-alternative' },
+        { label: 'Beelinguapp alternative', route: 'beelinguapp-alternative' },
       ],
     },
     boundaries: {

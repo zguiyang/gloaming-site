@@ -138,6 +138,38 @@ function buildFaqText(locale: Locale): FaqPageText {
           ],
         },
         {
+          id: 'learn-and-compare',
+          title: '阅读方法与工具对比',
+          items: [
+            {
+              question: '怎么用英文原著学英语？',
+              answer:
+                '选一本难度略高于当前水平、每页生词不多的原著；阅读时只查影响理解的词，卡住的段落用双语对照救急，读完一本再换下一本。完整方法见阅读指南。',
+              links: [
+                { label: '怎么用英文原著学英语（完整指南）', href: routePath(locale, 'learn-english-by-reading') },
+              ],
+            },
+            {
+              question: 'EPUB 阅读器可以点词翻译吗？',
+              answer:
+                '可以。Gloaming Reader 在阅读页选中单词即可看到音标、释义和它在当前这本书里的用法，还可以打开逐句双语对照，全程不必离开阅读页。',
+              links: [{ label: '在线 EPUB 阅读器功能介绍', href: routePath(locale, 'read-epub-online') }],
+            },
+            {
+              question: '双语对照阅读怎么实现？',
+              answer:
+                '在 Gloaming Reader 阅读页打开双语对照，读不懂的段落会逐句显示中文翻译；默认始终是英文原文，读完随时关掉。',
+              links: [{ label: '双语对照阅读详解', href: routePath(locale, 'shuangyu-duizhao-yuedu') }],
+            },
+            {
+              question: 'Gloaming 和蒙哥阅读器有什么区别？',
+              answer:
+                '蒙哥阅读器是移动端英文阅读 App；Gloaming Reader 是 Web 应用，浏览器免下载，主打带入自己的 EPUB 原版书、页内问 AI，并以 AGPL-3.0 开源、可免费自部署。逐项对比见替代方案页。',
+              links: [{ label: '蒙哥阅读器替代方案对比', href: routePath(locale, 'mengge-yueduqi-alternative') }],
+            },
+          ],
+        },
+        {
           id: 'limits',
           title: '使用限制与边界',
           items: [
@@ -401,6 +433,40 @@ function buildFaqText(locale: Locale): FaqPageText {
             question: 'Will these tools interrupt my reading?',
             answer:
               'Nothing opens by default. The page stays the English original; lookups, bilingual view, in-page AI, and listening all start only when you ask. Turn help off and the text still reads.',
+          },
+        ],
+      },
+      {
+        id: 'learn-and-compare',
+        title: 'Learning methods & comparisons',
+        items: [
+          {
+            question: 'How can I learn English by reading novels?',
+            answer:
+              'Pick a novel slightly above your level with few unknown words per page; look up only words that block understanding, use bilingual view for stuck paragraphs, and finish one book before starting the next. The full method is in our guide.',
+            links: [
+              { label: 'Learn English by reading (full guide)', href: routePath(locale, 'learn-english-by-reading') },
+            ],
+          },
+          {
+            question: "What's the best EPUB reader with a built-in dictionary?",
+            answer:
+              'Look for in-page lookups (pronunciation, definitions, in-book usage), a bilingual toggle, and progress that resumes where you stopped. Gloaming Reader does all three in the browser, with a free tier and open-source self-hosting.',
+            links: [
+              { label: 'Read EPUB online with translation & dictionary', href: routePath(locale, 'read-epub-online') },
+            ],
+          },
+          {
+            question: 'Can I read EPUB books with bilingual translation?',
+            answer:
+              'Yes. Turn on bilingual view in Gloaming Reader to see sentence-by-sentence Chinese translation beside the English original, and turn it off anytime. The default always stays the English original.',
+            links: [{ label: 'Bilingual reading, explained', href: routePath(locale, 'shuangyu-duizhao-yuedu') }],
+          },
+          {
+            question: 'Is there a free LingQ alternative?',
+            answer:
+              'Gloaming Reader has a $0 Free tier with the full reader and daily quotas, and it is open source (AGPL-3.0), so self-hosting is completely free. Hosted Pro is $6.9/mo at early-bird pricing. See the side-by-side comparison.',
+            links: [{ label: 'Gloaming Reader vs LingQ', href: routePath(locale, 'lingq-alternative') }],
           },
         ],
       },

@@ -3,6 +3,7 @@ import Link from 'next/link';
 import type { ReactNode } from 'react';
 
 import { SITE_TEXT } from '@/content/site';
+import { TOPIC_KEYS, TOPIC_LABELS } from '@/content/topics';
 import { pick, type Locale } from '@/lib/i18n';
 import { LEGAL_NAV_KEYS, routePath } from '@/lib/routes';
 import { APP_LIBRARY_URL, APP_PRICING_URL, GITHUB_URL, SUPPORT_EMAIL } from '@/lib/site-config';
@@ -34,7 +35,7 @@ export function SiteFooter({ locale }: { locale: Locale }) {
     <footer className="border-t border-outline-variant bg-background">
       <div className="container py-10 lg:py-12">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12 lg:gap-8">
-          <div className="flex max-w-xs flex-col gap-3 md:col-span-2 lg:col-span-5">
+          <div className="flex max-w-xs flex-col gap-3 md:col-span-2 lg:col-span-4">
             <Link href={routePath(locale, 'home')} className="flex w-fit items-center gap-2.5">
               <Image src="/brand/gloaming-mark.png" alt="" width={256} height={216} className="h-7 w-auto" />
               <span className="font-heading text-lg font-semibold tracking-tight text-foreground">
@@ -44,12 +45,22 @@ export function SiteFooter({ locale }: { locale: Locale }) {
             <p className="text-xs leading-relaxed text-muted-foreground">{text.tagline}</p>
           </div>
 
-          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-7 lg:gap-6">
+          <div className="grid grid-cols-2 gap-8 lg:col-span-8 lg:grid-cols-4 lg:gap-6">
             <FooterColumn title={text.footer.productTitle}>
               {FOOTER_PRODUCT_KEYS.map((key) => (
                 <li key={key}>
                   <Link href={routePath(locale, key)} className={linkClass}>
                     {text.nav[key]}
+                  </Link>
+                </li>
+              ))}
+            </FooterColumn>
+
+            <FooterColumn title={text.footer.guidesTitle}>
+              {TOPIC_KEYS.map((key) => (
+                <li key={key}>
+                  <Link href={routePath(locale, key)} className={linkClass}>
+                    {TOPIC_LABELS[locale][key]}
                   </Link>
                 </li>
               ))}
