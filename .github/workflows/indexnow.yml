@@ -33,6 +33,7 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 24
+          package-manager-cache: false
 
       # Vercel deploys independently of Actions. Poll the live homepage until the
       # build-commit meta tag matches this commit; never block the deployment itself.
