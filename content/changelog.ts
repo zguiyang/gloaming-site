@@ -26,12 +26,31 @@ export const CHANGELOG_TEXT: Record<Locale, ChangelogText> = {
   zh: {
     meta: {
       title: '更新日志 · Gloaming Reader',
-      description: 'Gloaming Reader 版本更新记录：按 git tag 整理的公开版本变更，从 V-0.3.5 回溯到首个公开版本。',
+      description: 'Gloaming Reader 版本更新记录：按 git tag 整理的公开版本变更，从 V-0.3.7 回溯到首个公开版本。',
     },
     title: '每个版本改了什么。',
     lead: '按发布时间倒序记录公开改动，只列用户可感知的变更，不含内部重构。',
     repoLinkLabel: '浏览全部提交',
     entries: [
+      {
+        tag: 'V-0.3.7',
+        date: '2026-12-16',
+        title: '实例默认模型恢复额度计费',
+        items: ['阅读辅助、翻译、标签翻译与词典释义回退到实例默认模型时，现在会正常计入每日 AI 额度。'],
+      },
+      {
+        tag: 'V-0.3.6',
+        date: '2026-12-16',
+        title: '安全加固与退款即时生效',
+        items: [
+          '退款或拒付成功后，对应的付费订阅立即终止，不再保留付费权益。',
+          '词典 AI 释义开始计入每日 AI 额度；自带 API Key 的用户改用自己的模型。',
+          '用户名登录与忘记密码接口补齐了和邮箱登录一致的频率限制。',
+          '修改密码后，其它设备上的会话会自动退出。',
+          '新增订阅对账任务，自动修复遗漏的开通与订阅状态偏差。',
+          '补齐安全响应头并收紧内容安全策略；提供商列表不再暴露掩码 Key 与内部地址。',
+        ],
+      },
       {
         tag: 'V-0.3.5',
         date: '2026-12-14',
@@ -163,12 +182,33 @@ export const CHANGELOG_TEXT: Record<Locale, ChangelogText> = {
     meta: {
       title: 'Changelog · Gloaming Reader',
       description:
-        'Gloaming Reader release notes: public changes organized by git tag, from V-0.3.5 back to the first public release.',
+        'Gloaming Reader release notes: public changes organized by git tag, from V-0.3.7 back to the first public release.',
     },
     title: 'What changed in each release.',
     lead: 'Public changes, newest first—only user-visible changes; internal refactors are omitted.',
     repoLinkLabel: 'Browse all commits',
     entries: [
+      {
+        tag: 'V-0.3.7',
+        date: '2026-12-16',
+        title: 'Instance-default model calls now count against quota',
+        items: [
+          'Assist, translation, tag translation, and dictionary enrichment that fall back to the instance default model now correctly consume the daily AI quota.',
+        ],
+      },
+      {
+        tag: 'V-0.3.6',
+        date: '2026-12-16',
+        title: 'Security hardening and instant refund enforcement',
+        items: [
+          'Refunds and chargebacks now end the matching paid subscription immediately instead of keeping paid access.',
+          'Dictionary AI enrichment now spends the daily AI quota; bring-your-own-key users are routed to their own model.',
+          'Username sign-in and the forgot-password endpoint now get the same rate limiting as email sign-in.',
+          'Changing your password now signs out sessions on your other devices.',
+          'A new billing reconciliation pass automatically repairs missed activations and subscription state drift.',
+          'Added security response headers and tightened the content security policy; the provider list no longer exposes masked keys or internal URLs.',
+        ],
+      },
       {
         tag: 'V-0.3.5',
         date: '2026-12-14',
